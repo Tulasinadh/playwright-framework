@@ -1,4 +1,0 @@
-❌ Pricing setup failed: locator.click: Test timeout of 500000ms exceeded.
-Call log:
-  - waiting for locator('//a[normalize-space()=\'Pricing\']')
-

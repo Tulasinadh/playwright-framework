@@ -1,4 +1,0 @@
-Product Setup Failed: locator.getAttribute: Test timeout of 30000ms exceeded.
-Call log:
-  - waiting for locator('//div[@class=\'status-control\']//label//input[@type=\'checkbox\']')
-
