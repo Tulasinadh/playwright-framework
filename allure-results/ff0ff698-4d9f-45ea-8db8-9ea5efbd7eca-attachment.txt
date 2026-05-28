@@ -1,0 +1,10 @@
+Product Setup Failed: locator.waitFor: SyntaxError: Failed to execute 'evaluate' on 'Document': The string 'locator('//span[normalize-space()=\'Products\']')' is not a valid XPath expression.
+    at Object.queryAll (<anonymous>:5935:25)
+    at InjectedScript._queryEngineAll (<anonymous>:6645:49)
+    at InjectedScript.querySelectorAll (<anonymous>:6632:30)
+    at eval (eval at evaluate (:302:30), <anonymous>:4:35)
+    at UtilityScript.evaluate (<anonymous>:304:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+Call log:
+  - waiting for locator('xpath=locator(\'//span[normalize-space()=\\\'Products\\\']\')') to be visible
+

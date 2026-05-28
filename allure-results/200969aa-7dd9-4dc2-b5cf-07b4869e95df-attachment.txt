@@ -1,0 +1,4 @@
+Product Setup Failed: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('//input[@placeholder=\'Code\']') to be visible
+

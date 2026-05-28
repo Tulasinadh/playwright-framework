@@ -1,0 +1,8 @@
+Admin Login: Starting login process.
+Navigated to Admin URL: http://qa-acg5.accuconnect.com/admin
+Admin login successful.
+Tax is already enabled in store
+Tax Provider changed to: Custom Tax
+Calculate Tax is ON
+Promotions is Disabled
+✅ General Settings saved successfully

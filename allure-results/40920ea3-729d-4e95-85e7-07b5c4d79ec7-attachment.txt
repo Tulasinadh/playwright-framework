@@ -1,0 +1,11 @@
+Product Setup Failed: expect(locator).toBeVisible() failed
+
+Locator: locator('//div[@class=\'status-control\']//label//input[@type=\'checkbox\']')
+Expected: visible
+Timeout: 10000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 10000ms
+  - waiting for locator('//div[@class=\'status-control\']//label//input[@type=\'checkbox\']')
+

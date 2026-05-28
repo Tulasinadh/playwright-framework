@@ -1,0 +1,10 @@
+Product Setup Failed: expect(locator).toBeVisible() failed
+
+Locator: locator('//span[normalize-space()=\'Save\']')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 30000ms
+  - waiting for locator('//span[normalize-space()=\'Save\']')
+

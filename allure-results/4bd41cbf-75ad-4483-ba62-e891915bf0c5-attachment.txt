@@ -1,0 +1,4 @@
+Pricing Setup Failed: locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('//input[@placeholder=\'Unit Price\']') to be visible
+

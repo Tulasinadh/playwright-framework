@@ -1,0 +1,34 @@
+Admin Login: Starting login process.
+Navigated to Admin URL: http://qa-acg5.accuconnect.com/admin
+Admin login successful.
+Tax Provider changed to: Custom Tax
+🚚 Shipping ENABLED
+🎁 Promotions ENABLED
+✅ Zero Order already correct
+Saving settings...
+✅ General Settings saved successfully
+Navigating back...
+🔙 Back to main settings page
+🚚 Navigated to Shipping settings
+No action needed for Weight per Package
+Shipping/Handling Fee set to: 2.25
+Order Base: Order, Weight: Check_Consolidated_100
+✅ Shipping settings saved
+Navigating back...
+🔙 Back to main settings page
+================ PAYMENT SETTINGS START ================
+➡️ Navigating to Payment Settings
+🔹 Single Payment Type detected: Billing
+🔧 Configuring Payment Type: Billing
+🖱️ Mouse adjusted
+➡️ Selecting Billing Payment Method
+✅ Billing Payment Method Active
+🔍 Cost Center Current State: true
+🔍 Ship = Bill Current State: true
+💾 Saving payment settings...
+🔙 Back to General Settings page
+🏁 Payment settings completed successfully
+================ PAYMENT SETTINGS END ================
+Products Overview not visible, clicking fallback element
+Navigated to Products Overview
+Navigated to Products Overview

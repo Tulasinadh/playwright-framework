@@ -1,0 +1,7 @@
+Product Setup Failed: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[normalize-space()=\'Overview\']')
+    - locator resolved to <a href="/admin/products" class="block py-2 px-4 text-base font-bold text-gray-600 hover:bg-gray-100 hover:text-gray-900 hover:rounded-xl font-medium">Overview</a>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+
