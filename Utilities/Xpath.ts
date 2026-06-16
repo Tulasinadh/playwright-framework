@@ -18,7 +18,7 @@ export class Xpath {
   taxSettings: Locator;
   fulfillmentLocationsSettings: Locator;
   collapseAll: Locator;
-  
+
 
   // ================= Save and Back =================
   settingsSave: Locator;
@@ -1035,3 +1035,5 @@ this.PaymentTypelength3 = this.page.locator("//ul[@id='ddlPaymentType_listbox']"
     
   }
 }
+
+

@@ -150,3 +150,52 @@ export type BasePriceData = Pick<
   | 'isTaxExempt'
 
 >;
+
+export type DiscountData = Pick<
+  TestData,
+  | 'enablePromotionsOrDiscounts'
+  | 'discPer'
+  | 'discount'
+
+>;
+
+export type AddonData = Pick<
+  TestData,
+  | 'addons'
+  | 'addonPricePerPiece'
+>;
+
+export type CouponCodePriceData = Pick<
+  TestData,
+  | 'enablePromotionsOrDiscounts'
+  | 'promotionCoupon'
+  | 'promotionDiscPer'
+  | 'promotionCoupon'
+>;
+
+export type PostageData = Pick<
+  TestData,
+  | 'postage'
+  | 'postagePricePerPiece'
+  | 'orderType'
+>;
+
+export type TaxData = Pick<
+  TestData,
+  | 'tax'
+  |'calculateTaxCondition'
+>;
+export type ShippingPriceData = Pick<
+  TestData,
+  | 'orderBaseShipping'
+  | 'shippingPricePerPiece'
+
+>;
+export type FulfillmentData = Pick<
+  TestData,
+  | 'fullfilmentShippingOrHandlingFee'
+  | 'fullfilmentShippingMarkupFee'
+  | 'fullfilmentShippingOrHandlingFeeTypeAmountPercent'
+  | 'fullfilmentShippingMarkupFeeAmountPercentTypeAmount'
+  | 'userOrderShippingHandlingFee'
+>;

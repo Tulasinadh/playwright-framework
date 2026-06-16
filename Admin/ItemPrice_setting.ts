@@ -18,7 +18,7 @@ export class ProductPricingPage {
     await locator.click();
 
     // Select existing value
-    await this.page.keyboard.press('Control+shift+Home');
+    await this.page.keyboard.press('Control+Shift+Home');
 
     // Clear selected value
     await this.page.keyboard.press('Backspace');
@@ -218,8 +218,8 @@ await this.page.waitForSelector('//tbody/tr', {
 
         console.log('Applying ITEM PER PRICE');
 
-        await this.xpath.priceEnterTextBox.fill(
-          data.productPricePP
+       await this.xpath.priceEnterTextBox.fill(
+        data.productPricePP.toString()
         );
 
         await this.xpath.priceTypeDropDown.click();
@@ -262,7 +262,7 @@ await this.page.waitForSelector('//tbody/tr', {
         );
 
         await this.xpath.weightEnterTextBox.fill(
-          data.weightDecimalText
+          data.weightDecimalText.toString()
         );
 
         const currentType =

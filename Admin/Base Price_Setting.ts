@@ -140,7 +140,7 @@ await basePriceBox.fill(String(data.productBasePrice));
  console.log('Product base price is updated');
 // Small stabilization wait
 await this.page.waitForTimeout(1000);
-/*
+
 
 // Handle popup if it appears again
 if (await this.xpath.productAlertOK.isVisible().catch(() => false)) {
@@ -152,10 +152,11 @@ if (await this.xpath.productAlertOK.isVisible().catch(() => false)) {
     timeout: 15000
   });
 }
-*/
+
 
 // Download price
 const downloadBox = this.xpath.downloadPrice;
+await expect(downloadBox).toBeVisible({ timeout: 10000 });
 await downloadBox.click();
 await this.page.keyboard.press('Control+Shift+Home');
 await this.page.keyboard.press('Backspace');

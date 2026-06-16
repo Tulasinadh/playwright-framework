@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test';
+import { Page,expect } from '@playwright/test';
 import { Xpath } from '../Utilities/Xpath';
 import { TestData } from '../Admin/Admin_types';
 
@@ -162,6 +162,8 @@ export class GeneralSettingsPage {
   // =========================
   // PROMOTIONS
   // =========================
+
+  /*
   async setPromotions(value: 'ON' | 'OFF') {
     const toggle = this.xpath.enablePromotionsOrDiscounts;
 
@@ -186,7 +188,29 @@ export class GeneralSettingsPage {
       console.log('✅ Promotions already correct');
     }
   }
+  */
+async setPromotions(value: 'ON' | 'OFF') {
+  console.log(`Promotions value from test data: ${value}`);
 
+  const toggle = this.xpath.enablePromotionsOrDiscounts;
+  const isEnabled = await toggle.isChecked();
+
+  if (value === 'ON') {
+    if (isEnabled) {
+      console.log('✅ Promotions already ENABLED');
+    } else {
+      await toggle.check();
+      console.log('🎁 Promotions ENABLED');
+    }
+  } else {
+    if (!isEnabled) {
+      console.log('✅ Promotions already DISABLED');
+    } else {
+      await toggle.uncheck();
+      console.log('🚫 Promotions DISABLED');
+    }
+  }
+}
   // =========================
   // ZERO AMOUNT ORDER
   // =========================
@@ -221,7 +245,7 @@ export class GeneralSettingsPage {
   async saveSettings() {
 await this.xpath.settingsSave.click();
 console.log('Saving settings...');
-
+await this.page.waitForTimeout(10000); // waits 5 seconds
 // wait for save to complete (toast, spinner, or UI change)
 await this.page.waitForLoadState('networkidle');
 console.log('✅ General Settings saved successfully');
