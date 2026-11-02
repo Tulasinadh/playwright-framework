@@ -59,6 +59,7 @@ export class AddonPricingPage {
 
       // Clear field (Playwright way)
       await priceInput.click();
+      
       await this.page.keyboard.press('Control+A');
       await this.page.keyboard.press('Backspace');
 

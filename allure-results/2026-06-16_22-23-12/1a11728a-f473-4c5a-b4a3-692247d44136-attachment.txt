@@ -1,0 +1,111 @@
+Admin Login: Starting login process.
+Navigated to Admin URL: http://qa-acg5.accuconnect.com/admin
+Admin login successful.
+Tax Provider changed to: Custom Tax
+🚚 Shipping ENABLED
+Promotions value from test data: ON
+🎁 Promotions ENABLED
+✅ Zero Order already correct
+Saving settings...
+✅ General Settings saved successfully
+Navigating back...
+🔙 Back to main settings page
+🚚 Navigated to Shipping settings
+No action needed for Weight per Package
+Shipping/Handling Fee set to: 2.25
+Order Base: Order, Weight: Check_Consolidated_100
+✅ Shipping settings saved
+Navigating back...
+🔙 Back to main settings page
+================ PAYMENT SETTINGS START ================
+➡️ Navigating to Payment Settings
+🔹 Single Payment Type detected: Billing
+🔧 Configuring Payment Type: Billing
+🖱️ Mouse adjusted
+➡️ Selecting Billing Payment Method
+✅ Billing Payment Method Active
+🔍 Cost Center Current State: false
+✅ Cost Center ENABLED
+🔍 Ship = Bill Current State: false
+✅ Shipping Address = Billing ENABLED
+💾 Saving payment settings...
+🔙 Back to General Settings page
+🏁 Payment settings completed successfully
+================ PAYMENT SETTINGS END ================
+Products Overview not visible, clicking fallback element
+clicked on products label
+Navigated to Products Overview
+Navigated URL: https://qa-acg5.accuconnect.com/admin/products/edit/433777
+Checkbox selected: false
+Cleared Existing base price
+Product base price is updated
+Cleared Existing download price
+Product download price is updated
+Tax Exempt set to NO
+Product Info saved
+Product Alert OK clicked
+Product setup completed: Dynamic xmpie_AT
+================ PRODUCT PRICING START ================
+Clicked Pricing Icon
+Searching Product Code: Price_AT
+Opened Price Details
+Total Rows Found: 6
+Checking Row 1: 1 - 10
+Matching Quantity Row Found: 1
+Applying ITEM PER PRICE
+No Shipping Weight
+Clicked Save Button
+Price Details Saved Successfully
+Returned To Admin Home
+================ PRODUCT PRICING END ================
+=========== DISCOUNT SETUP START ===========
+Clicked Promotions Icon
+Navigated to Promotion section
+Searching Promotion: Discount_AT1
+Clicked Edit
+Current Toggle State: true
+Discount Percentage Toggle OFF
+Discount value is zero
+Promotion Saved Successfully
+Returned To Admin Home
+=========== DISCOUNT SETUP END ===========
+=========== ADDON PRICE SETUP START ===========
+Navigated to Pricing Settings For Add-ons
+Entered Addon Price Code: Addon_AT
+Opened Price Details
+Entered Addon Price: 0.45
+Selected NON-ZERO price type option
+Addon Price Saved Successfully
+Returned To Admin Home
+=========== ADDON PRICE SETUP END ===========
+=========== COUPON SETUP START ===========
+Navigated to Promotion section for Coupon.
+Searched for promotion: Coupon_AT1
+Clicked edit on promotion coupon
+Discount Percentage Toggle OFF
+Coupon value is ZERO
+Promotion > Coupon details saved successfully
+Returned to Admin Home
+=========== COUPON SETUP END ===========
+Order Type is ShipToMyAddress. Skipping Postage Setup.
+=========== TAX SETTINGS START ===========
+Navigating to TAX Settings
+Entered Tax Value: 7.85
+TAX Settings saved successfully
+Returned to Admin Home
+=========== TAX SETTINGS END ===========
+=========== SHIPPING PRICE SETUP START ===========
+Navigating to Pricing Settings For Shipping Price
+Entered ShippingPriceCode: shipping_AT
+Entered base shipping price: 54.62
+Selected Per Piece Shipping pricing type
+Shipping price setting completed successfully
+Returned To Admin Home
+=========== SHIPPING PRICE SETUP END ===========
+Fulfillment fees not applicable. Removing Fulfillment Details.
+=========== DELETE FULFILLMENT DETAILS START ===========
+Cleared Shipping / Handling Fee
+Cleared Shipping Markup Fee
+Fulfillment details deleted successfully
+Returned to Admin Home
+=========== DELETE FULFILLMENT DETAILS END ===========

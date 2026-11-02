@@ -199,3 +199,145 @@ export type FulfillmentData = Pick<
   | 'fullfilmentShippingMarkupFeeAmountPercentTypeAmount'
   | 'userOrderShippingHandlingFee'
 >;
+
+export type ViewSummaryPriceInformation = Pick<
+  TestData,
+  | 'quantity'
+  | 'productPricePP'
+  | 'subTotal'
+  | 'addons'
+  | 'postage'
+  | 'downloadPrice'
+  | 'totalPrice'
+  | 'discPer'
+  | 'discountCalculationFromSubTotal'
+  | 'orderType'
+  | 'parameters'
+  | 'productType'
+  | 'orderBase'
+  | 'enablePromotionsOrDiscounts'
+  | 'weightType'
+  | 'priceAfterApplyingFulfillmentShippingMarkupFee'
+  | 'orderAmountValue'
+  | 'decimalValue'
+  | 'productBasePrice'
+>;
+
+export type ShoppingCartPriceInformation = Pick<
+  TestData,
+  | 'quantity'
+  | 'subTotal'
+  | 'productPricePP'
+  | 'discount'
+  | 'addons'
+  | 'totalPrice'
+  | 'discPer'
+  | 'orderType'
+  | 'parameters'
+  | 'productType'
+  | 'orderBase'
+  | 'weightType'
+  | 'enablePromotionsOrDiscounts'
+  | 'discountCalculationFromSubTotal'
+  | 'priceAfterApplyingFulfillmentShippingMarkupFee'
+  | 'orderAmountValue'
+  | 'decimalValue'
+>;
+
+export type OrderCheckOutPriceInformation = Pick<
+  TestData,
+  | 'quantity'
+  | 'productPricePP'
+  | 'discount'
+  | 'addons'
+  | 'totalPrice'
+  | 'total'
+  | 'promotionCoupon'
+  | 'promotionDiscPer'
+  | 'tax'
+  | 'priceAfterCalculatingTax'
+  | 'addonPricePerPiece'
+  | 'discPer'
+  | 'promotionDiscountAfterSubtractingFromSubtotal'
+  | 'discountCalculationFromSubTotal'
+  | 'orderType'
+  | 'parameters'
+  | 'productType'
+  | 'orderBase'
+  | 'orderBaseShipping'
+  | 'calculateTaxCondition'
+  | 'enablePromotionsOrDiscounts'
+  | 'weightType'
+  | 'subTotal'
+  | 'orderAmountValue'
+  | 'userOrderShippingHandlingFee'
+  | 'priceAfterApplyingFulfillmentShippingMarkupFee'
+  | 'isShippingTaxable'
+  | 'priceAfterApplyingCoupon'
+  | 'isTaxExempt'
+  | 'decimalValue'
+  | 'shippingPricePerPiece'
+  | 'enablePromotionsOrDiscounts'
+>;
+
+export type OrderSummaryPriceVerification = Pick<
+  TestData,
+  | 'totalPrice'
+  | 'total'
+  | 'tax'
+  | 'priceAfterCalculatingTax'
+  | 'orderType'
+  | 'subTotal'
+  | 'userOrderShippingHandlingFee'
+  | 'shippingPricePerPiece'
+>;
+export type Gen5ViewOrdersOrderInfo = Pick<
+  TestData,
+  | 'subTotal'
+  | 'total'
+  | 'addons'
+  | 'shippingPricePerPiece'
+  | 'tax'
+  | 'priceAfterCalculatingTax'
+  | 'userOrderShippingHandlingFee'
+  | 'postage'
+  | 'discPer'
+  | 'discount'
+  | 'discountCalculationFromSubTotal'
+  | 'enablePromotionsOrDiscounts'
+  | 'promotionDiscPer'
+  | 'promotionCoupon'
+  | 'promotionDiscountAfterSubtractingFromSubtotal'
+  | 'orderType'
+> & {
+  pageName: string;
+  priceType: string;
+  store: string;
+};
+
+export type Gen5ViewOrdersProductsinfo = Pick<
+  TestData,
+  | 'subTotal'
+  | 'addons'
+  | 'postage'
+  | 'discPer'
+  | 'discount'
+  | 'discountCalculationFromSubTotal'
+  | 'enablePromotionsOrDiscounts'
+  | 'quantity'
+  | 'productPricePP'
+  | 'orderType'
+> & {
+  pageName: string;
+  store: string;
+};
+
+export type Gen5ViewOrdersShippinginfo = Pick<
+  TestData,
+  | 'orderBaseShipping'
+  | 'shippingPricePerPiece'
+>& {
+  pageName: string;
+  store: string;
+};
+
