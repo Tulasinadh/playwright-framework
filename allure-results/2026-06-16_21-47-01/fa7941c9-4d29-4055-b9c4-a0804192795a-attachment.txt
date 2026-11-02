@@ -1,4 +1,0 @@
-Delete Fulfillment details failed: locator.waitFor: Test ended.
-Call log:
-  - waiting for locator('//input[@placeholder=\'Shipping/Handling Fee\']') to be visible
-
